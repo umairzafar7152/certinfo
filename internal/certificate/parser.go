@@ -17,7 +17,7 @@ type Info struct {
 	SerialNumber      string    `json:"serial_number"`
 	NotBefore         time.Time `json:"not_before"`
 	NotAfter          time.Time `json:"not_after"`
-	SignatureAlgo     string    `jsosn:"signature_algorithm"`
+	SignatureAlgo     string    `json:"signature_algorithm"`
 	PublicKeyAlgo     string    `json:"public_key_algorithm"`
 	IsCA              bool      `json:"is_ca"`
 	SHA256Fingerprint string    `json:"sha256_fingerprint"`
